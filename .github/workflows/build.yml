@@ -16,6 +16,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
+      # the repo has no gradlew script, so run the wrapper jar directly
       - name: Build release APK
         run: java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain assembleRelease --no-daemon
 
